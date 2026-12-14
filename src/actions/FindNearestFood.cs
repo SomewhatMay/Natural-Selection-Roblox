@@ -1,6 +1,6 @@
 using Microsoft.Xna.Framework;
 using Classes.CellObjects;
-using ConstantsNamespace;
+using Constants;
 using Other;
 using System;
 using Interfaces;
@@ -48,7 +48,7 @@ public class FindNearestFood : IAction {
 
     private bool OutOfBounds(int x, int y)
     {   
-        return (x < 0 || x >= Constants.WorldExtents.X) || (y < 0 || y >= Constants.WorldExtents.Y);
+        return (x < 0 || x >= GameConstants.WorldExtents.X) || (y < 0 || y >= GameConstants.WorldExtents.Y);
     }
 
     private bool Spiral(int x, int y, Func<int, int, int, int, bool> callback)
